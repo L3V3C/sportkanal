@@ -1,0 +1,7 @@
+<?php
+
+return [
+    // Google reCAPTCHA v3 keys
+    'site_key' => 'YOUR_RECAPTCHA_SITE_KEY',
+    'secret'   => 'YOUR_RECAPTCHA_SECRET',
+];

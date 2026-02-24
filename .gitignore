@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / build
+node_modules/
+dist/
+build/
+
+# PHP vendor
+vendor/
+
+# Environment and secrets
+.env
+.env.*
+
+# Backend config files containing credentials
+backend-php/config/*.php
+backend-php/config/*.local.php
+
+# Uploaded files
+public/uploads/
+
+# Logs
+backend-php/storage/
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Misc
+.history/

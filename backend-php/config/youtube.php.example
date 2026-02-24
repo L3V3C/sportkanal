@@ -1,0 +1,10 @@
+<?php
+
+return [
+    // Replace these with your real values in a local, non-committed file `youtube.php`
+    'client_id'     => 'YOUR_GOOGLE_CLIENT_ID',
+    'client_secret' => 'YOUR_GOOGLE_CLIENT_SECRET',
+    'refresh_token' => 'YOUR_GOOGLE_REFRESH_TOKEN',
+    'api_key'       => 'YOUR_GOOGLE_API_KEY',
+    'sync_comments' => false,
+];

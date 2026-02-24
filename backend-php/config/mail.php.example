@@ -1,0 +1,12 @@
+<?php
+
+return [
+    'host'       => 'smtp.example.com',
+    'port'       => 587,
+    'encryption' => 'tls',
+    'username'   => 'SMTP_USERNAME',
+    'password'   => 'SMTP_PASSWORD',
+    'from_name'  => 'Sportkanal',
+    'from_email' => 'no-reply@example.com',
+    'to_email'   => 'admin@example.com',
+];
